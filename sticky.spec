@@ -1,5 +1,5 @@
 Name:		sticky
-Version:	1.35
+Version:	1.36
 Release:	1
 Summary:	Sticky Notes app
 License:        GPL-3+
